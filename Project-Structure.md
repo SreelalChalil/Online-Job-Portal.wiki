@@ -22,7 +22,7 @@ The functions of each stakeholders are broadly divided into corresponding module
               * Job Posting and updating.    
               * Viewing applicant profiles and shortlist/select them for jobs.    
 
-* **jobportal/admin **     
+* **jobportal/admin**     
         Functions:    
           * Jobseeker/Employer account validation/Removal.    
           * Website management and providing proper notifications.    
