@@ -5,8 +5,8 @@
 * Job seeker
 * Employer
 
-The functions of each stakeholders are broadly divided into corresponding modules as you can see in the project directory:
-* jobportal/jobseeker     
+The functions of each stakeholders are broadly divided into corresponding modules as you can see in the project directory:    
+* **jobportal/jobseeker**     
            Functions:     
                * Job Seeker Registration.    
                * Login/Logout.    
@@ -14,7 +14,7 @@ The functions of each stakeholders are broadly divided into corresponding module
                * Resume posting and updating.     
                * Job searching, viewing job details/employer details and Applying for jobs.    
 
-* jobportal/employer     
+* **jobportal/employer**     
             Functions:     
               * Employer Registration.     
               * Login/Logout.    
@@ -22,10 +22,10 @@ The functions of each stakeholders are broadly divided into corresponding module
               * Job Posting and updating.    
               * Viewing applicant profiles and shortlist/select them for jobs.    
 
-* jobportal/admin   
-        Functions:
-          * Jobseeker/Employer account validation/Removal.
-          * Website management and providing proper notifications.
+* **jobportal/admin **     
+        Functions:    
+          * Jobseeker/Employer account validation/Removal.    
+          * Website management and providing proper notifications.    
 
 
 
