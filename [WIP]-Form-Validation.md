@@ -1,10 +1,10 @@
-## Form Validation Method:
+##Form Validation Method:
 
 In this project a combination of Php & AJAX script is used for validating the HTML form inputs.   
 Visit w3schools to learn more about AJAX (http://www.w3schools.com/ajax/).   
 Forms elements that require no text validation is given the HTML5 attribute "required" so that such elements cant be empty.  
 
-### The AJAX part:
+###The AJAX part:
     
 The AJAX script is located at **js/validate.js**   
  
@@ -46,7 +46,7 @@ CODE:
 The response text from server side is obtained by the AJAX script and it is written to the corresponding error label (field) to notify the user. 
 
 ***
-### The PHP part:
+###The PHP part:
 
 A small snippet from **valid.php** file  in "js" directory is given below:
 
@@ -65,7 +65,7 @@ A small snippet from **valid.php** file  in "js" directory is given below:
 ****
 In the php file we carry out server side validation, we perform many comparisons here against the query(value) and type.
 ****
-### JavaScript part
+###JavaScript part
 
 The script part from **register_user.php** is given below:
 
