@@ -4,6 +4,7 @@ In this project a combination of Php & AJAX script is used for validating the HT
 Visit w3schools to learn more about AJAX (http://www.w3schools.com/ajax/).   
 Forms elements that require no text validation is given the HTML5 attribute "required" so that such elements cant be empty.  
 
+### The AJAX part:
     
 The AJAX script is located at **js/validate.js**   
  
@@ -27,6 +28,7 @@ The AJAX script is located at **js/validate.js**
 `xmlhttp.send();`        
 `}`       
 `      
+### The PHP part:
 
 A small snippet from **valid.php** file  in "js" directory is given below:
 
@@ -40,8 +42,11 @@ A small snippet from **valid.php** file  in "js" directory is given below:
  `else if (strlen($value) < 3) {`      
 `echo "Must be 3+ letters";`      
 `} `       
-`}`      
-`
+`}`        
+
+****
+### JavaScript part
+
 The script part from **register_user.php** is given below:
 
 `<script type="text/javascript">`     
@@ -88,3 +93,4 @@ Script activation:
   
 On submitting the form the function **checkForm()** is called and it simply check if all the error field are empty or not. If all fields are empty a **true** is returned so that the form will be submitted. Otherwise the user is alerted to fill in with correct details.
 
+****
