@@ -26,3 +26,18 @@ The AJAX script is located at **js/validate.js**
 `xmlhttp.send();`        
 `}`       
 `      
+
+A small snippet from **valid.php** file  in "js" directory is given below:
+
+`include_once('config.php');`    
+`$value = $_GET['query'];`     
+`$formfield = $_GET['type']; // type of validation to do`         
+`// Check Valid or Invalid user name when user enters user name in username input field.`  
+`if ($formfield == "username") {`   
+	` if($value=="")`      
+    `echo "Name Cant be empty";`  
+ `else if (strlen($value) < 3) {`      
+`echo "Must be 3+ letters";`      
+`} `       
+`}`      
+`
