@@ -27,7 +27,9 @@ The AJAX script is located at **js/validate.js**
 `xmlhttp.open("GET", "/job_portal/js/valid.php?type=" + type + "&query=" + query, true);`        
 `xmlhttp.send();`        
 `}`       
-`      
+***
+In this AJAX script we define the function **validate(type,field, query)** .    
+it accepts 3 arguments **type**, **feild**, and **query**. **type** is the type of validation to be performed, feild is the error feild (label tag) in html document where error message is to be displayed and
 ### The PHP part:
 
 A small snippet from **valid.php** file  in "js" directory is given below:
