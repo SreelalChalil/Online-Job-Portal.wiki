@@ -32,8 +32,18 @@ The AJAX script is located at **js/validate.js**
 
 In this AJAX script we define the function **validate(type,field, query)** .    
 it accepts 3 arguments **type**, **field**, and **query**. **type** is the type of validation to be performed, **field** is the error field id (label tag) in html document where error message is to be displayed. The query argument is the value a user input to a html form element.
-Here we use _onblur_ event to call the function _validate(type,field, query)_ thus at the moment the user leave focus on an input element, it will be validated.
-The AJAX script pass the function arguments to the php page **valid.php** using GET method. The response text from server side is obtained by the AJAX script and it is written to the corresponding error label (field) to notify the user. 
+Here we use _onblur_ event to call the function _validate(type,field, query)_ thus at the moment the user leave focus on an input element, it will be validated.    
+
+**CODE:**    
+`<input type="email" name="useremail" placeholder="Your E-mail" class="form-control" id="email" 
+                        required onblur="validate('email','emailerror',this.value)">`    
+
+The AJAX script pass the function arguments to the php page **valid.php** using GET method. 
+    
+CODE:    
+`xmlhttp.open("GET", "/job_portal/js/valid.php?type=" + type + "&query=" + query, true)`    
+
+The response text from server side is obtained by the AJAX script and it is written to the corresponding error label (field) to notify the user. 
 
 ***
 ### The PHP part:
