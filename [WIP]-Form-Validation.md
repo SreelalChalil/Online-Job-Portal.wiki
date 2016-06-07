@@ -4,6 +4,7 @@ In this project a combination of Php & AJAX script is used for validating the HT
 Visit w3schools to learn more about AJAX (http://www.w3schools.com/ajax/).   
 Forms elements that require no text validation is given the HTML5 attribute "required" so that such elements cant be empty.  
 
+    
 The AJAX script is located at **js/validate.js**   
  
 `function validate(type,field, query) {`    
@@ -41,7 +42,6 @@ A small snippet from **valid.php** file  in "js" directory is given below:
 `} `       
 `}`      
 `
-
 The script part from **register_user.php** is given below:
 
 `<script type="text/javascript">`     
@@ -73,4 +73,18 @@ The script part from **register_user.php** is given below:
 `}`   
         `}`      
  
-` </script>`     
+` </script>` 
+
+
+***
+In the HTML document, there are different form elements defined. All the form elements are given a unique id attribute and a name. Some form elements that do not have to be text validated are only validated with **required** attribute so that it cant be submitted empty.
+Every elements that should be validated with this scripts are given a corresponding label tag eg: **emailerror**, **skillerror** etc.    
+
+HTML code:    
+ `<label id="emailerror" class="error" ></label>`     
+  
+Script activation:     
+` <FORM id="reguser" onsubmit="return checkForm()" METHOD="post" ACTION="process_user.php">`       
+  
+On submitting the form the function **checkForm()** is called and it simply check if all the error field are empty or not. If all fields are empty a **true** is returned so that the form will be submitted. Otherwise the user is alerted to fill in with correct details.
+
